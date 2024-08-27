@@ -52,7 +52,7 @@ So do we. Once a page is reached all the selectors that start with "a_" will be 
 So does this framework. The current downside is that the FastAPI mock server has to be started manually as a process.
 
 ## Running multiple features
-The approaches differ a bit between Cypress and our implementation. In their case is done like this https://docs.cypress.io/guides/cloud/smart-orchestration/parallelization#Grouping-by-spec-context .  The groupping is done by file. In our case is a for loop inside `runner.py` after the comment `# load the method names from `/Tests/Web` that contain the keywords`. It receives a list of keywords and it creates a big list with all the methods that can be run. The current implementation is inspired from Behat and Cucumber where they even support regex to include or exclude words.
+The approaches differ a bit between Cypress and our implementation. In their case is done like this https://docs.cypress.io/guides/cloud/smart-orchestration/parallelization#Grouping-by-spec-context .  The groupping is done by file. In our case is a for loop inside `runner.py` after the comment ```# load the method names from `/Tests/Web` that contain the keywords```. It receives a list of keywords and it creates a big list with all the methods that can be run. The current implementation is inspired from Behat and Cucumber where they even support regex to include or exclude words.
 
 ## Running in parallel
 Not implemented at all yet.
